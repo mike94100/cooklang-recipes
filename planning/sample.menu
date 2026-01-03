@@ -1,0 +1,47 @@
+---
+servings: 2
+---
+
+==Day 0==
+
+-- delivery around 4pm
+
+Dinner:
+- @hake fillet{2}(baked) with @./Sides/Mashed Potatoes{2%servings}
+- @./Salads/Boring{2%servings}
+
+-- do prep for burrito
+
+==Day 1==
+
+Breakfast:
+- @./Breakfast/Mexican Style Burrito{2%servings}
+- @filter coffee{1%cup} and @tea{1%cup}
+
+Lunch:
+- @./Lunches/Spaghetti Bolognese{}
+- @./Salads/Boring{2%servings}
+
+Dinner:
+- @./Salads/Caprese{2}
+
+==Day 2==
+
+Breakfast:
+- @./Breakfast/Mexican Style Burrito{2%servings}
+- @filter coffee{1%cup} and @tea{1%cup}
+
+Lunch:
+- @./Slowcooker/Slow-cooker beef stew{1/2} with @rice{1%cup}(boiled)
+
+Dinner:
+- @./Salads/Prawn Evening Salad{2} + @sourdough bread{1%slice}
+
+== Snacks ==
+- @kefir{2}
+- @dates
+- @apples
+- @yogurt biscuits{3}
+
+== Batch Prep ==
+- @./Freezable/Kotletter{}
